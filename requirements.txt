@@ -1,0 +1,4 @@
+psutil>=5.9.0
+google-generativeai>=0.3.0
+colorama>=0.4.6
+pyreadline3>=3.5.0
